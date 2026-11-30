@@ -46,7 +46,7 @@ jobs:
             exit 1
           fi
 
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           path: repo
 
@@ -86,7 +86,7 @@ jobs:
               --branch metrics-data
 
       - name: Check out metrics-data for the dashboard read (post-harvest, post-heartbeat)
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: ${{ github.repository }}
           ref: metrics-data
@@ -124,13 +124,13 @@ jobs:
       # carries its own manifest), assembles + seals the evidence bundle, records `prepared`.
       # The evidence job below finishes the ledger after the real deploy. Both checkouts are
       # pinned to commit SHAs, same rule as every action pin in this file.
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: shiki-yusuke/release-evidence
           ref: b2b1a0169df9cdc07fb3f2ce033a060313bfebbe
           path: release-evidence
 
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: shiki-yusuke/ai-agent-skills-playbook
           ref: 1b9551254768ce0d4e272855ed29a2802ad37edb
@@ -197,17 +197,17 @@ jobs:
     permissions:
       contents: write # push the ledger + bundle to metrics-data
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           path: repo
 
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: shiki-yusuke/release-evidence
           ref: b2b1a0169df9cdc07fb3f2ce033a060313bfebbe
           path: release-evidence
 
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: shiki-yusuke/ai-agent-skills-playbook
           ref: 1b9551254768ce0d4e272855ed29a2802ad37edb
