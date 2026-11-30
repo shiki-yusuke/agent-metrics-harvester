@@ -37,7 +37,7 @@
     "better-sqlite3": "^11.3.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "^1.9.4",
+    "@biomejs/biome": "^2.6.9",
     "@types/better-sqlite3": "^7.6.11",
     "@types/node": "^20.14.0",
     "esbuild": "^0.25.12",
