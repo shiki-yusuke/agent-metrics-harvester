@@ -23,7 +23,6 @@
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json && node scripts/copy-test-assets.mjs",
-    "build:bundle": "npm run build && node scripts/build-bundle.mjs",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "lint": "biome check .",
     "lint:fix": "biome check --write .",
@@ -40,7 +39,6 @@
     "@biomejs/biome": "^2.6.9",
     "@types/better-sqlite3": "^7.6.11",
     "@types/node": "^22.10.0",
-    "esbuild": "^0.25.12",
     "typescript": "^5.6.0"
   }
 }
