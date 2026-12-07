@@ -10,19 +10,19 @@ import path from "node:path";
 import { describe, it } from "node:test";
 import { logFirstParentForPath } from "../../src/cognitive-debt/git.js";
 import {
-  type CommitSpec,
-  type Scenario,
   buildScenario,
+  type CommitSpec,
   runScenario,
+  type Scenario,
 } from "../support/cognitive-debt-fixtures.js";
 import {
   EVAL_DATE,
-  type Json,
-  R1_DIGEST,
   expectedMissing,
+  type Json,
   m3Spec,
   makePair,
   pairFiles,
+  R1_DIGEST,
   r2Valid,
 } from "../support/m3-pairs.js";
 

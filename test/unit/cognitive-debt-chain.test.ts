@@ -4,7 +4,7 @@
 
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { type Revision, effectiveRevision } from "../../src/cognitive-debt/chain.js";
+import { effectiveRevision, type Revision } from "../../src/cognitive-debt/chain.js";
 import { jcsDigest } from "../../src/cognitive-debt/jcs.js";
 import { parseUtcTimestamp } from "../../src/cognitive-debt/time.js";
 import {

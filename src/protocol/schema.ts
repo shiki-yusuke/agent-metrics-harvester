@@ -312,9 +312,9 @@ function validateTokenUsageData(data: unknown, pathStr: string): string[] {
       if (records.length > MAX_RECORDS) {
         errors.push(`${pathStr}.records: array length ${records.length} > maxItems ${MAX_RECORDS}`);
       }
-      records.forEach((r, i) =>
-        errors.push(...validateTokenUsageRecord(r, `${pathStr}.records[${i}]`)),
-      );
+      records.forEach((r, i) => {
+        errors.push(...validateTokenUsageRecord(r, `${pathStr}.records[${i}]`));
+      });
     }
   }
   if ("coverage" in data) errors.push(...validateCoverage(data.coverage, `${pathStr}.coverage`));

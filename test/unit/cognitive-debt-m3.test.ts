@@ -9,27 +9,27 @@ import path from "node:path";
 import { describe, it } from "node:test";
 import { serializeOutput } from "../../src/cognitive-debt/jcs.js";
 import {
-  type CommitSpec,
-  type Scenario,
   buildScenario,
+  type CommitSpec,
   runScenario,
+  type Scenario,
 } from "../support/cognitive-debt-fixtures.js";
 import {
   EVAL_DATE,
+  expectedMissing,
   INVALID_CUTS,
   type Json,
+  m3Spec,
+  makePair,
   OTHER_DIGEST,
   type Pair,
   type PairOptions,
+  pairFiles,
   R1_DIGEST,
   R2_DIGEST,
+  r2Valid,
   VALID_CUTS,
   WRONG_DIGEST,
-  expectedMissing,
-  m3Spec,
-  makePair,
-  pairFiles,
-  r2Valid,
 } from "../support/m3-pairs.js";
 
 // biome-ignore lint/suspicious/noExplicitAny: parsed report under test

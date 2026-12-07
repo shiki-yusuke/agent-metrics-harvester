@@ -9,7 +9,7 @@ import path from "node:path";
 import { after, before, describe, it } from "node:test";
 import { fileURLToPath } from "node:url";
 import { serializeOutput } from "../../src/cognitive-debt/jcs.js";
-import { type Scenario, baseSpec, buildScenario } from "../support/cognitive-debt-fixtures.js";
+import { baseSpec, buildScenario, type Scenario } from "../support/cognitive-debt-fixtures.js";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const BIN = path.join(HERE, "..", "..", "src", "cognitive-debt", "main.js");

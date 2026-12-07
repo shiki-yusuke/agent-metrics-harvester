@@ -6,7 +6,7 @@
 
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { type FingerprintInput, computeInputFingerprint } from "../../src/report/fingerprint.js";
+import { computeInputFingerprint, type FingerprintInput } from "../../src/report/fingerprint.js";
 
 const BASE: FingerprintInput = {
   snapshots: [{ upsertKey: "am1_abc", markerSha: "a".repeat(64) }],

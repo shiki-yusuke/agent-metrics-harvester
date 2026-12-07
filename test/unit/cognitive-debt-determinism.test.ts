@@ -8,16 +8,16 @@ import path from "node:path";
 import { describe, it } from "node:test";
 import { serializeOutput } from "../../src/cognitive-debt/jcs.js";
 import {
-  EVENT_1,
-  SHA_A,
-  SHA_B,
   ackRecord,
   approvalEvent,
   baseSpec,
   buildScenario,
   bundle,
+  EVENT_1,
   laneEvidenceDoc,
   runScenario,
+  SHA_A,
+  SHA_B,
 } from "../support/cognitive-debt-fixtures.js";
 
 // biome-ignore lint/suspicious/noExplicitAny: parsed report

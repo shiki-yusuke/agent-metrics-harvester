@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { ReportArgError, parseReportArgs } from "../../src/cli/report-args.js";
+import { parseReportArgs, ReportArgError } from "../../src/cli/report-args.js";
 
 const BASE = [
   "cost-per-pr",

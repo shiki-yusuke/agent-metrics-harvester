@@ -9,7 +9,7 @@ import { existsSync } from "node:fs";
 import Database from "better-sqlite3";
 import type { StoredSnapshot } from "../../application/types.js";
 import type { SnapshotReader } from "../../report/snapshot-reader.js";
-import { SNAPSHOT_COLUMNS, type SnapshotRow, rowToStoredSnapshot } from "./mapping.js";
+import { rowToStoredSnapshot, SNAPSHOT_COLUMNS, type SnapshotRow } from "./mapping.js";
 
 export class SqliteSnapshotReader implements SnapshotReader {
   constructor(private readonly filePath: string) {}

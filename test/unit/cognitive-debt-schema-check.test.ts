@@ -6,10 +6,10 @@ import { fileURLToPath } from "node:url";
 import { jcsDigest } from "../../src/cognitive-debt/jcs.js";
 import { m3Mode } from "../../src/cognitive-debt/m3.js";
 import {
-  UnsupportedSchemaKeywordError,
   assertSupportedSchema,
   checkSchema,
   declaresInputDigest,
+  UnsupportedSchemaKeywordError,
   withoutRequiredInputDigest,
 } from "../../src/cognitive-debt/schema-check.js";
 

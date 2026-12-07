@@ -3,7 +3,7 @@
 // set, which does not need a general-purpose argument-parsing framework.
 
 import { parseNonNegativeIntFlag } from "./numeric-flag.js";
-import { PathTraversalError, assertNoPathTraversal } from "./path-safety.js";
+import { assertNoPathTraversal, PathTraversalError } from "./path-safety.js";
 
 export interface CliOptions {
   readonly repos: readonly string[];

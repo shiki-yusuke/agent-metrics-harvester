@@ -12,7 +12,7 @@
 // numerator only ever reads StoredSnapshot.payload.generated_at. Neither can leak into the
 // other's period check.
 
-import { type Period, isWithinPeriod } from "./period.js";
+import { isWithinPeriod, type Period } from "./period.js";
 import type { PrMetadataRecord } from "./pr-metadata/types.js";
 import type { SnapshotReader } from "./snapshot-reader.js";
 

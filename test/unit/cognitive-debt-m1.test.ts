@@ -3,7 +3,7 @@
 
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { EXP_1, baseSpec, explanation, runSpec } from "../support/cognitive-debt-fixtures.js";
+import { baseSpec, EXP_1, explanation, runSpec } from "../support/cognitive-debt-fixtures.js";
 
 const FILE = `explanations/${EXP_1}.json`;
 

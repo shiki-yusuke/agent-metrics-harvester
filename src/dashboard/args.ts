@@ -4,7 +4,7 @@
 // `agent-metrics-dashboard --store jsonl --store-path <path> --aggregates-dir <dir> --out <dir>
 // [--now <iso>]`.
 
-import { PathTraversalError, assertNoPathTraversal } from "../cli/path-safety.js";
+import { assertNoPathTraversal, PathTraversalError } from "../cli/path-safety.js";
 
 export class DashboardArgError extends Error {}
 

@@ -6,7 +6,7 @@
 // incomplete rather than silently keeping whatever partial records were found -- spec §3's
 // "headline KPI を出さない" starts here, one level below cost-per-pr.ts.
 
-import { type ShouldStop, fetchMergedPrsBulk } from "./bulk-fetch.js";
+import { fetchMergedPrsBulk, type ShouldStop } from "./bulk-fetch.js";
 import {
   addCoverage,
   loadCache,
@@ -16,7 +16,7 @@ import {
   upsertRecords,
 } from "./cache.js";
 import type { GithubSearchClient } from "./github-search-client.js";
-import { type PrMetadataCache, type PrMetadataRecord, emptyCache } from "./types.js";
+import { emptyCache, type PrMetadataCache, type PrMetadataRecord } from "./types.js";
 
 export type MetadataMode = "auto" | "cache-only";
 
@@ -109,4 +109,4 @@ export async function resolveMetadata(
   };
 }
 
-export { loadCache, saveCache, emptyCache };
+export { emptyCache, loadCache, saveCache };

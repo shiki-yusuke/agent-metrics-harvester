@@ -96,7 +96,7 @@ describe("cognitive-debt min_cell", () => {
     );
     // The suppressed map itself is null-prototype: a bare `__proto__` key is kept and serialized.
     const bare = emptySuppressed();
-    bare.__proto__ = { reason: "min_cell", unit: "approval", n_lt: 5 };
+    Reflect.set(bare, "__proto__", { reason: "min_cell", unit: "approval", n_lt: 5 });
     // With a `{}` literal this assignment sets the prototype and canonicalize writes "{}".
     assert.equal(
       canonicalize(bare),

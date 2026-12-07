@@ -43,7 +43,9 @@ export function assertSupportedSchema(schema: unknown, at = "$"): void {
         assertSupportedSchema(sub, `${at}.properties.${name}`);
       }
     } else if (key === "allOf" || key === "oneOf") {
-      (value as unknown[]).forEach((sub, i) => assertSupportedSchema(sub, `${at}.${key}[${i}]`));
+      (value as unknown[]).forEach((sub, i) => {
+        assertSupportedSchema(sub, `${at}.${key}[${i}]`);
+      });
     } else if (
       key === "items" ||
       key === "if" ||
@@ -115,9 +117,9 @@ function validateAgainst(schema: Schema, instance: unknown, at: string, errors: 
       errors.push(`${at}: fewer than minItems`);
     }
     if (schema.items !== undefined) {
-      instance.forEach((item, i) =>
-        validateAgainst(schema.items as Schema, item, `${at}[${i}]`, errors),
-      );
+      instance.forEach((item, i) => {
+        validateAgainst(schema.items as Schema, item, `${at}[${i}]`, errors);
+      });
     }
   }
   if (instance !== null && typeof instance === "object" && !Array.isArray(instance)) {

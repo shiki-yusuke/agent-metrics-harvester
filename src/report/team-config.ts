@@ -85,8 +85,7 @@ export function parseTeamConfigYaml(text: string): TeamConfig {
   i++;
 
   const teamsLine = lines[i];
-  if (!teamsLine || teamsLine.content !== "teams:")
-    fail('expected "teams:"', teamsLine?.lineNumber);
+  if (teamsLine?.content !== "teams:") fail('expected "teams:"', teamsLine?.lineNumber);
   const teamsIndent = (teamsLine as Line).indent;
   i++;
 
@@ -103,7 +102,7 @@ export function parseTeamConfigYaml(text: string): TeamConfig {
     i++;
 
     const reposLine = lines[i];
-    if (!reposLine || reposLine.content !== "repositories:" || reposLine.indent <= teamIndent) {
+    if (reposLine?.content !== "repositories:" || reposLine.indent <= teamIndent) {
       fail(
         `expected "repositories:" under team "${name}"`,
         reposLine?.lineNumber ?? nameLine.lineNumber,

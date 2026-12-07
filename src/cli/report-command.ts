@@ -10,8 +10,8 @@ import { SafetyValve } from "../application/safety-valve.js";
 import { type ComparisonResult, compareResults } from "../report/comparison.js";
 import {
   type CostPerPrResult,
-  DEFAULT_MIN_SAMPLE_SIZE,
   computeCostPerPr,
+  DEFAULT_MIN_SAMPLE_SIZE,
 } from "../report/cost-per-pr.js";
 import { computeInputFingerprint } from "../report/fingerprint.js";
 import { isWithinPeriod, resolvePeriod } from "../report/period.js";

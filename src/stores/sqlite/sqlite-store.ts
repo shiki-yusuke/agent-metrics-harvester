@@ -16,7 +16,7 @@ import type {
   StoredSnapshot,
 } from "../../application/types.js";
 import { CheckpointConflictError } from "../../application/types.js";
-import { SNAPSHOT_COLUMNS, type SnapshotRow, rowToStoredSnapshot } from "./mapping.js";
+import { rowToStoredSnapshot, SNAPSHOT_COLUMNS, type SnapshotRow } from "./mapping.js";
 
 const SCHEMA = `
 CREATE TABLE IF NOT EXISTS checkpoints (

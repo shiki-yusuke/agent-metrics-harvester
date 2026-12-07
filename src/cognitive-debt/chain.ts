@@ -6,9 +6,9 @@
 // M2 (section 2.2) and are carried here as statuses for m2.ts / ack.ts to count in their own unit.
 
 import { logFirstParentForPath, lsTree, showBlob, showFile } from "./git.js";
-import { CognitiveDebtInputError, type LaneEvidenceDoc, isRecord, parseJson } from "./inputs.js";
+import { CognitiveDebtInputError, isRecord, type LaneEvidenceDoc, parseJson } from "./inputs.js";
 import { byteCompare, jcsDigest } from "./jcs.js";
-import { type UtcInstant, compareUtc, parseUtcTimestamp } from "./time.js";
+import { compareUtc, parseUtcTimestamp, type UtcInstant } from "./time.js";
 
 export const RELEASE_MISSING_CODES = [
   "no_release_event",
