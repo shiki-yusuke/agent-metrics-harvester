@@ -7,6 +7,13 @@ numbers here track the package's own `version` field, not a release.
 ## [Unreleased]
 
 ### Changed
+- Building and running the CLI from source now requires Node.js 22.14.0 or
+  later. Node.js 18 and 20 have reached end of life. CI tests Node.js 22,
+  24, and 26.
+- The composite GitHub Action now sets up Node.js 24 instead of 20. Later
+  steps in the calling job inherit Node.js 24 on `PATH`. Workflows that
+  need a different version for later steps can run `actions/setup-node`
+  again after the harvester step.
 - `test/contract/vendor/UPSTREAM.md`: upstream commit re-pinned from `d99e480` (not reachable
   from playbook `main`) to `e60ed28`, the `main` commit with the identical
   `contracts/agent-metrics/v1/` tree (`6e228bc`). No vendored file changed.
