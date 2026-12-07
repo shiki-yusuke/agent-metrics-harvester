@@ -6,7 +6,7 @@
   "type": "module",
   "private": true,
   "engines": {
-    "node": ">=18"
+    "node": ">=22.14.0"
   },
   "bin": {
     "agent-metrics-harvester": "./dist/src/cli/main.js",
@@ -34,12 +34,12 @@
     "test:e2e": "node --test dist/test/e2e/*.test.js"
   },
   "dependencies": {
-    "better-sqlite3": "^11.3.0"
+    "better-sqlite3": "^13.2.0"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.9",
     "@types/better-sqlite3": "^7.6.11",
-    "@types/node": "^20.14.0",
+    "@types/node": "^22.10.0",
     "esbuild": "^0.25.12",
     "typescript": "^5.6.0"
   }

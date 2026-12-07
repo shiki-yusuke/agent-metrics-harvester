@@ -85,8 +85,9 @@ deliberate — see the trust model below.
 
 This package is **not published to the npm registry** (`package.json` is
 `private: true` on purpose) — it is distributed as source in this public
-repository, plus the GitHub Action wrapper described below. To run either
-binary, clone this repository and build from source:
+repository, plus the GitHub Action wrapper described below. Building and
+running the CLI from source requires Node.js 22.14.0 or later. (better-sqlite3 13 needs Node-API 10, available from 22.14.0.) Node.js 18 and
+20 have reached end of life. To build from source, run:
 
 ```bash
 git clone https://github.com/shiki-yusuke/agent-metrics-harvester.git
@@ -200,6 +201,11 @@ YAML), and commits the state branch back — **only if something changed**. See
 [`action.yml`](action.yml) (at the repository root, so `uses:
 shiki-yusuke/agent-metrics-harvester@v1` resolves) and the scripts it calls
 under [`action/`](action).
+
+The composite action now sets up Node.js 24 (previously 20). This updates
+`PATH` for the rest of the calling job, so later steps that invoke `node`
+or `npm` use Node.js 24. If a later step needs a different version, add
+`actions/setup-node` after the harvester step.
 
 ### Scheduling
 
@@ -651,8 +657,8 @@ persisted to its store, and re-fetched through the unchanged/idempotent
 or a claim of broad production usage — it demonstrates the wiring across
 repositories, not scale or long-term reliability.
 
-Separately, this repository's own CI runs the full suite (typecheck, lint,
-`node --test`) on `ubuntu-latest` with Node 22, and is green. (An earlier
+Separately, this repository's own CI runs typecheck, lint, and the full
+test suite in an `ubuntu-latest` matrix with Node.js 22, 24, and 26. (An earlier
 Node 22/Linux-specific `RangeError` in the deep-nesting-payload guard —
 never observed on this project's macOS/Node 24 development environment —
 was root-caused and fixed with a stack-constrained local reproduction; see
