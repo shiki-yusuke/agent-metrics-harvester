@@ -8,7 +8,7 @@
 // unlike push-aggregate's.
 
 import { existsSync } from "node:fs";
-import { readFile, readdir } from "node:fs/promises";
+import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { projectAggregateRecord } from "../aggregates/schema.js";
 import type {

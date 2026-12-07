@@ -8,10 +8,10 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import {
   type CoverageRange,
+  emptyCache,
   PR_METADATA_CACHE_VERSION,
   type PrMetadataCache,
   type PrMetadataRecord,
-  emptyCache,
   recordKey,
 } from "./types.js";
 

@@ -29,7 +29,7 @@ import type {
   RawComment,
 } from "../../src/application/types.js";
 import { decodeMarker, decodePayloadObject } from "../../src/protocol/decode.js";
-import { MAX_DEPTH, checkLimits } from "../../src/protocol/limits.js";
+import { checkLimits, MAX_DEPTH } from "../../src/protocol/limits.js";
 import { scanPersonalDimensions } from "../../src/protocol/personal-dimension.js";
 import { JsonlStore } from "../../src/stores/jsonl/jsonl-store.js";
 import {

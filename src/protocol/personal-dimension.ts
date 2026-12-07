@@ -46,9 +46,9 @@ export function scanPersonalDimensions(value: unknown, rootPath = ""): string[] 
     if (frame.depth > HARD_DEPTH_CEILING) continue;
     const { node, path, depth } = frame;
     if (Array.isArray(node)) {
-      node.forEach((item, i) =>
-        stack.push({ node: item, path: `${path}[${i}]`, depth: depth + 1 }),
-      );
+      node.forEach((item, i) => {
+        stack.push({ node: item, path: `${path}[${i}]`, depth: depth + 1 });
+      });
       continue;
     }
     if (node !== null && typeof node === "object") {

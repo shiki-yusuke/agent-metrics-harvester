@@ -5,11 +5,11 @@
 // commit whose committer date is <= as_of. Non-git inputs are hashed byte-for-byte and listed in
 // `inputs[].files[]` sorted by path (byte order). The working tree and index are never read.
 
-import { readFile, readdir } from "node:fs/promises";
+import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
 import { isGitRepo, revListFirstParentFromHead } from "./git.js";
 import { byteCompare, sha256Hex } from "./jcs.js";
-import { type UtcInstant, parseUtcTimestamp } from "./time.js";
+import { parseUtcTimestamp, type UtcInstant } from "./time.js";
 
 export class CognitiveDebtInputError extends Error {}
 

@@ -4,7 +4,7 @@
 // stderr, so stdout stays a single, cleanly-parseable artifact (spec §1: "stdout は選択した1
 // 形式のみ。警告・API使用量は stderr").
 
-import { ReportArgError, parseReportArgs } from "./report-args.js";
+import { parseReportArgs, ReportArgError } from "./report-args.js";
 import { runReport } from "./report-command.js";
 
 async function main(): Promise<void> {

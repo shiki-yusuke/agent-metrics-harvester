@@ -6,20 +6,20 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import { describe, it } from "node:test";
 import {
-  type M3Evaluation,
-  type M3Schemas,
   aggregateM3,
   classifyPair,
+  type M3Evaluation,
+  type M3Schemas,
 } from "../../src/cognitive-debt/m3.js";
 import { withoutRequiredInputDigest } from "../../src/cognitive-debt/schema-check.js";
 import {
   GOLDEN_DIR,
   INVALID_CUTS,
+  makePair,
   type Pair,
   R1_DIGEST,
   VALID_CUTS,
   WRONG_DIGEST,
-  makePair,
 } from "../support/m3-pairs.js";
 
 const VENDOR = path.join(GOLDEN_DIR, "..");

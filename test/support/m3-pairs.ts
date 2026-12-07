@@ -10,7 +10,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { jcsDigest } from "../../src/cognitive-debt/jcs.js";
 import { inputManifestDigest, recordDigest } from "../../src/cognitive-debt/m3.js";
-import { type CommitSpec, type FileContent, baseSpec, bundle } from "./cognitive-debt-fixtures.js";
+import { baseSpec, bundle, type CommitSpec, type FileContent } from "./cognitive-debt-fixtures.js";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 export const GOLDEN_DIR = path.join(HERE, "..", "contract", "vendor", "release-evidence", "golden");

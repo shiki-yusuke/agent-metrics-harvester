@@ -5,18 +5,18 @@
 // JCS (src/cognitive-debt/jcs.ts) and manifest sort (src/cognitive-debt/m3.ts).
 
 import assert from "node:assert/strict";
-import { readFileSync, readdirSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { describe, it } from "node:test";
 import { fileURLToPath } from "node:url";
 import { jcsDigest } from "../../src/cognitive-debt/jcs.js";
 import {
-  INPUT_ERROR_CODES,
-  UNKNOWN_REASON_CODES,
   classifyPair,
+  INPUT_ERROR_CODES,
   inputDigest,
   inputManifestDigest,
   recordDigest,
+  UNKNOWN_REASON_CODES,
 } from "../../src/cognitive-debt/m3.js";
 import { checkSchema, withoutRequiredInputDigest } from "../../src/cognitive-debt/schema-check.js";
 

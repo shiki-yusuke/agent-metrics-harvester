@@ -8,12 +8,12 @@
 // nor uncovered_paths is "state unknown" too (but not malformed): `dropped` is reserved for an
 // explanation whose file left the tree (design 2.1).
 
-import { type Estimate, RISK_CLASSES, type Revision } from "./chain.js";
+import { type Estimate, type Revision, RISK_CLASSES } from "./chain.js";
 import { lsTree, revListFirstParent, showBlob } from "./git.js";
-import { type SelectedCommit, isRecord, parseJson } from "./inputs.js";
+import { isRecord, parseJson, type SelectedCommit } from "./inputs.js";
 import { byteCompare } from "./jcs.js";
 import { elapsedDays, nearestRank } from "./stats.js";
-import { type UtcInstant, compareUtc, formatUtcSeconds } from "./time.js";
+import { compareUtc, formatUtcSeconds, type UtcInstant } from "./time.js";
 
 const OLDEST_LIMIT = 10;
 

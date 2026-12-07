@@ -3,7 +3,7 @@
 // computed; not declared -> not_computed without reading any evaluation pair).
 
 import assert from "node:assert/strict";
-import { cpSync, mkdtempSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { cpSync, mkdtempSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { describe, it } from "node:test";
@@ -11,10 +11,10 @@ import { fileURLToPath } from "node:url";
 import { PERSONAL_DIMENSION_KEYS as SRC_PERSONAL_DIMENSION_KEYS } from "../../src/cognitive-debt/inputs.js";
 import { jcsDigest } from "../../src/cognitive-debt/jcs.js";
 import { DEFAULT_VENDOR_DIR } from "../../src/cognitive-debt/run.js";
-import { bundle } from "../support/cognitive-debt-fixtures.js";
 import {
   baseSpec,
   buildScenario,
+  bundle,
   runScenario,
   runSpec,
 } from "../support/cognitive-debt-fixtures.js";

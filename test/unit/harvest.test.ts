@@ -3,7 +3,7 @@ import { mkdtemp, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { after, before, describe, it } from "node:test";
-import { InitialRunRequiresBoundsError, harvestRepository } from "../../src/application/index.js";
+import { harvestRepository, InitialRunRequiresBoundsError } from "../../src/application/index.js";
 import { SafetyValve } from "../../src/application/safety-valve.js";
 import type {
   CommentSource,

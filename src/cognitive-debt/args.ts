@@ -1,7 +1,7 @@
 // Flag parser for `agent-metrics-cognitive-debt` (cognitive-debt-metrics/v0 design section 4).
 // Hand-rolled like src/cli/args.ts -- no argument-parsing dependency.
 
-import { type UtcInstant, parseUtcTimestamp } from "./time.js";
+import { parseUtcTimestamp, type UtcInstant } from "./time.js";
 
 export interface CognitiveDebtOptions {
   readonly releaseIds: string;

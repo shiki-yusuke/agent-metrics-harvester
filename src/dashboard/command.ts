@@ -10,11 +10,11 @@ import type { SnapshotReader } from "../report/snapshot-reader.js";
 import { JsonlSnapshotReader } from "../stores/jsonl/jsonl-snapshot-reader.js";
 import { SqliteSnapshotReader } from "../stores/sqlite/sqlite-snapshot-reader.js";
 import { readAggregates } from "./aggregates-reader.js";
+import type { AllRepositoriesReader } from "./all-repositories-reader.js";
 import {
   JsonlAllRepositoriesReader,
   SqliteAllRepositoriesReader,
 } from "./all-repositories-reader.js";
-import type { AllRepositoriesReader } from "./all-repositories-reader.js";
 import type { DashboardOptions } from "./args.js";
 import { computeDashboardData } from "./compute.js";
 import { readEmptyReasonConfig } from "./empty-reason-config.js";

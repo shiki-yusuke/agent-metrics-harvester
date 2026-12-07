@@ -7,14 +7,14 @@ import { adoptAck } from "../../src/cognitive-debt/ack.js";
 import type { AckRecord } from "../../src/cognitive-debt/inputs.js";
 import { parseUtcTimestamp } from "../../src/cognitive-debt/time.js";
 import {
-  EVENT_1,
-  SHA_A,
-  SHA_B,
   ackRecord,
   approvalEvent,
   baseSpec,
   bundle,
+  EVENT_1,
   runSpec,
+  SHA_A,
+  SHA_B,
 } from "../support/cognitive-debt-fixtures.js";
 
 const B1 = bundle("R1", "L-1");

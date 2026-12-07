@@ -20,9 +20,9 @@ import { CheckpointConflictError } from "../../application/types.js";
 import {
   type CheckpointLine,
   type RejectionLine,
+  replayJsonlJournal,
   type SeenLine,
   type SnapshotLine,
-  replayJsonlJournal,
   seenKey,
 } from "./journal.js";
 

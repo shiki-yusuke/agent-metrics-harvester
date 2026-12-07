@@ -12,7 +12,7 @@ import {
   saveCache,
   upsertRecords,
 } from "../../src/report/pr-metadata/cache.js";
-import { type PR_METADATA_CACHE_VERSION, emptyCache } from "../../src/report/pr-metadata/types.js";
+import { emptyCache, type PR_METADATA_CACHE_VERSION } from "../../src/report/pr-metadata/types.js";
 
 describe("rangeCoversFully", () => {
   it("is true for an exact single covering range", () => {

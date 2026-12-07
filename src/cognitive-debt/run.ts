@@ -12,8 +12,8 @@ import { computeAck } from "./ack.js";
 import { CognitiveDebtArgError, HELP_TEXT, parseCognitiveDebtArgs } from "./args.js";
 import { loadAllEstimates, releaseMissingCounts, resolveChain } from "./chain.js";
 import {
-  CognitiveDebtInputError,
   buildInputs,
+  CognitiveDebtInputError,
   hashDirJson,
   hashFile,
   parseAckComposite,
@@ -24,7 +24,7 @@ import {
 import { NonWellFormedStringError, serializeOutput } from "./jcs.js";
 import { computeM1 } from "./m1.js";
 import { buildM2Units, computeM2 } from "./m2.js";
-import { type M3Schemas, M3_NOT_COMPUTED, computeM3, m3Mode } from "./m3.js";
+import { computeM3, M3_NOT_COMPUTED, type M3Schemas, m3Mode } from "./m3.js";
 import { buildReport } from "./report.js";
 import { assertSupportedSchema, withoutRequiredInputDigest } from "./schema-check.js";
 import { missingEntry } from "./stats.js";

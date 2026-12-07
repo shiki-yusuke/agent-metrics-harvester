@@ -4,7 +4,7 @@
 // the harvest CLI's own argument surface.
 
 import { parseNonNegativeIntFlag } from "./numeric-flag.js";
-import { PathTraversalError, assertNoPathTraversal } from "./path-safety.js";
+import { assertNoPathTraversal, PathTraversalError } from "./path-safety.js";
 
 export class ReportArgError extends Error {}
 

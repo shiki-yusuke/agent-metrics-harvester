@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { SafetyValve, boundedBackoffDelayMs } from "../../src/application/safety-valve.js";
+import { boundedBackoffDelayMs, SafetyValve } from "../../src/application/safety-valve.js";
 
 describe("SafetyValve", () => {
   it("stops once maxApiRequests is reached", () => {
