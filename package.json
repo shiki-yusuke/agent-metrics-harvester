@@ -38,7 +38,7 @@
   "devDependencies": {
     "@biomejs/biome": "^2.6.10",
     "@types/better-sqlite3": "^7.6.11",
-    "@types/node": "^22.10.0",
+    "@types/node": "^26.6.12",
     "typescript": "^7.0.2"
   }
 }
