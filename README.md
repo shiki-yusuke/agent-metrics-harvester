@@ -169,6 +169,8 @@ transport-layer decision:
 
 ## GitHub Action
 
+Requires Actions runner 2.327.1 or newer (the action runs `actions/setup-node` v7). GitHub-hosted runners already satisfy this; self-hosted runners may need an update.
+
 ```yaml
 name: agent-metrics-harvest
 on:
