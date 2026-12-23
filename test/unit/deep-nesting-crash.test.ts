@@ -85,6 +85,28 @@ describe("deep nesting does not crash the process", () => {
     }
   });
 
+  it("decodePayloadObject checks depth before serializing the payload", () => {
+    // The test above only catches a missing early depth check while JSON.stringify overflows at
+    // DEPTH. Since V8 13.8 (Node.js 25+) plain objects go through an iterative fast path, so the
+    // wrong order returns the same payload_too_deep result there. Watching for the toJSON call
+    // tests the order itself, independent of the Node.js version and stack size.
+    let serialized = false;
+    const hostile = {
+      schema: "token-usage/v1",
+      data: buildDeeplyNestedValue(MAX_DEPTH + 1),
+      toJSON() {
+        serialized = true;
+        return {};
+      },
+    };
+    const outcome = decodePayloadObject(hostile);
+    assert.equal(outcome.kind, "rejected");
+    if (outcome.kind === "rejected") {
+      assert.ok(outcome.reasons.some((r) => r.code === "payload_too_deep"));
+    }
+    assert.equal(serialized, false, "payload must not be serialized before the depth check");
+  });
+
   it("decodeMarker rejects a marker-wrapped ~5000-level-deep payload as payload_too_deep", () => {
     // Built via direct iterative JSON-text construction (not markerTextFor(hostileJsObject)):
     // stringifying the deep object here, before decodeMarker is even invoked, would crash the
