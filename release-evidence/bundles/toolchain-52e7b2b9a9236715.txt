@@ -1,0 +1,2 @@
+node=v24.24.0
+package-lock.json=sha256:4ab7e8d08893aa24c5f2cd960e6aa9c3839fa3b9d4b8f000b85a3ed85940ce28
