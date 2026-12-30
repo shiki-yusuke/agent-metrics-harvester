@@ -76,8 +76,7 @@ const REQUIRED: readonly (keyof typeof VALUE_FLAGS)[] = [
 ];
 
 export type ParsedArgs =
-  | { readonly help: true }
-  | (CognitiveDebtOptions & { readonly help: false });
+  { readonly help: true } | (CognitiveDebtOptions & { readonly help: false });
 
 /** A relative path inside a repo: non-empty, not absolute, no "." / ".." segment. */
 function assertRepoRelative(value: string, flag: string): string {

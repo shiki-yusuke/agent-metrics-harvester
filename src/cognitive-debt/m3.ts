@@ -105,8 +105,7 @@ export interface M3Schemas {
 }
 
 export type PairVerdict =
-  | { readonly code: PairMissingCode }
-  | { readonly code: null; readonly evaluation: M3Evaluation };
+  { readonly code: PairMissingCode } | { readonly code: null; readonly evaluation: M3Evaluation };
 
 /** "sha256:" + hex(sha256(JCS(value))), or null when JCS cannot represent the value (a lone
  * surrogate, or a number JSON.parse turned into Infinity). A digest that cannot be computed is
