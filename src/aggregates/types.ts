@@ -54,6 +54,4 @@ export interface HeartbeatRecord {
 }
 
 export type AggregateRecord =
-  | AttributionAuditSummaryRecord
-  | CalibrationPointRecord
-  | HeartbeatRecord;
+  AttributionAuditSummaryRecord | CalibrationPointRecord | HeartbeatRecord;
