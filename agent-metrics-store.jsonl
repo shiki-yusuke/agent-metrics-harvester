@@ -38,3 +38,6 @@
 {"t":"checkpoint","source":"shiki-yusuke/agent-cost","checkpoint":{"updatedAt":"2026-08-14T23:34:11Z","commentId":5299190909,"etag":"W/\"0fd8512f8c64353a16fc5af7df66d2fd0c1ab81a7389a77bf33a076c982b7894\""}}
 {"t":"checkpoint","source":"shiki-yusuke/evidence-docs","checkpoint":{"updatedAt":"2026-08-01T00:00:00Z","commentId":0,"etag":"W/\"e0a6de284f37bc67c14e92c2dd8b27e23b0b5e9979b8dd775857f263283bc604\""}}
 {"t":"checkpoint","source":"shiki-yusuke/spec-lane","checkpoint":{"updatedAt":"2026-08-06T20:50:53Z","commentId":5209039976,"etag":"W/\"6852e5bffb5b859f91c71efa5101dbf4fa936d7200e5470e534e7d9b824c9290\""}}
+{"t":"checkpoint","source":"shiki-yusuke/spec-lane","checkpoint":{"updatedAt":"2026-08-06T20:50:53Z","commentId":5209039976,"etag":"W/\"786995dfb5f29e73beca3ac873b975bacf2cc56ae12a3c48459b36deb234b7ad\""}}
+{"t":"checkpoint","source":"shiki-yusuke/agent-metrics-harvester","checkpoint":{"updatedAt":"2026-08-01T00:00:00Z","commentId":0,"etag":"W/\"35d419f87dd7943c8e89f8c749dc526c9db816f300f82cb983fcf7eff3dce94e\""}}
+{"t":"checkpoint","source":"shiki-yusuke/agent-cost","checkpoint":{"updatedAt":"2026-08-14T23:34:11Z","commentId":5299190909,"etag":"W/\"2b60e1a448cc5f4f3d7dea4b08fbc8261c9912e00f73ad79aa9f1523d050d2b8\""}}
