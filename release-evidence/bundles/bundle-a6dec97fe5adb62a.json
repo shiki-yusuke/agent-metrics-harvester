@@ -1,0 +1,41 @@
+{
+  "schema_version": "release-evidence/v0",
+  "release_id": "agent-metrics-dashboard@53125627449-1",
+  "source": {
+    "repo": "shiki-yusuke/agent-metrics-harvester",
+    "commit_sha": "31d76b91819f9147bd14f44ff740ff5a71598f79",
+    "tree_digest": "4d55f8ba4e65fd26c367f613328c09ad74f2095c",
+    "resolution": "git_tree"
+  },
+  "lane_ref": null,
+  "lane_ref_omitted": {
+    "code": "no_lane_scheduled_rebuild",
+    "note": "Scheduled/dispatched dashboard rebuild from main; no lane exists per rebuild. Each contributing PR carried its own lane where one applied."
+  },
+  "review": null,
+  "review_omitted": {
+    "code": "scheduled_rebuild_deploys_reviewed_main",
+    "note": "This deploy ships whatever main already contains; per-change review happened on the PRs that reached main, not on this rebuild."
+  },
+  "artifacts": [
+    {
+      "kind": "static_site",
+      "digest": "sha256:d4afe4f62e66dbc7eae742171cb5efef97225158f40d8e90b50febe765a697db",
+      "content_manifest_digest": "sha256:e60dec44a00d26ef8033238aacc4427cabca1eaa4e8c632ec98505278fb6c55a"
+    }
+  ],
+  "build": {
+    "recipe_digest": "sha256:a10c76a996776420e0661a27dcf3f2219279e720ce47dc4fc5b5a6f78143f3ab",
+    "recipe_ref": ".github/workflows/dashboard.yml",
+    "toolchain_digest": "sha256:04669bfdf408998c6fb7cbaab3a86be0350da4ded77c49e4e36d8b19a70903be",
+    "toolchain_ref": "toolchain.txt (recorded alongside the ledger)"
+  },
+  "known_deviations": [],
+  "rollback": {
+    "previous_release_id": "agent-metrics-dashboard@52943815679-1"
+  },
+  "integrity": {
+    "level": "digest_only",
+    "signature": null
+  }
+}
